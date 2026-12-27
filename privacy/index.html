@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy | Life jr</title>
+  <meta name="description" content="How Life jr handles local data, optional Life jr Cloud accounts, sync, backups, Notion imports and account deletion.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Privacy Policy | Life jr">
+  <meta property="og:description" content="How Life jr handles local data, optional Life jr Cloud accounts, sync, backups, Notion imports and account deletion.">
+  <meta property="og:url" content="https://alhosseinjr.github.io/life-jr-legal/privacy/">
+  <meta name="twitter:card" content="summary">
+  <link rel="stylesheet" href="https://alhosseinjr.github.io/life-jr-legal/assets/styles.css">
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <div class="topbar">
+        <a class="brand" href="https://alhosseinjr.github.io/life-jr-legal/">Life jr</a>
+        <nav aria-label="Legal and support">
+          <a href="https://alhosseinjr.github.io/life-jr-legal/privacy/" aria-current="page">Privacy</a><a href="https://alhosseinjr.github.io/life-jr-legal/terms/">Terms</a><a href="https://alhosseinjr.github.io/life-jr-legal/support/">Support</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+  <main id="main">
+    <div class="wrap">
+    <article class="card">
+<h1>Life jr Privacy Policy</h1>
+<p><strong>Effective date:</strong> 2026-12-27<br />
+<strong>App:</strong> Life jr (iOS, bundle <code>com.jr.lifeapp</code>)<br />
+<strong>Contact:</strong> <a href="https://github.com/alhosseinjr/life-jr-legal/issues">https://github.com/alhosseinjr/life-jr-legal/issues</a></p>
+<h2>1. Local-first by default</h2>
+<p>Life jr is designed to keep your planning and habit data on your iPhone. Without signing in to Life jr Cloud and without connecting Notion, the app does not send your notes, tasks, goals, projects, habits, metrics, reviews or profile photo/name to a server. You can use every core feature without an account.</p>
+<h2>2. Optional Life jr Cloud account</h2>
+<p>If you choose to create an account, you may sign in with Google, Sign in with Apple, or an email sign-in code. We receive and store:</p>
+<ul>
+<li>Your account identifier (Supabase Auth user ID), email address, and name if your sign-in provider shares it.</li>
+<li>Synced records you choose to sync: tasks, projects, areas, goals and milestones, habits and habit logs, metrics and metric readings, notes, and saved reviews (including the counts shown on a review). These are stored as individual rows in separate per-account tables in our Supabase database (hosted in the European Union, <code>eu-central-1</code>), together with a server revision number, update time and a deletion marker when a row is removed. Sync runs when the app opens while you are signed in and when you tap <strong>Sync now</strong>. If two devices change the same row, the newer cloud revision wins.</li>
+<li>Cloud copies you explicitly upload: when you tap Back up, we store the snapshot you upload (the same planning, habit, metric, note, review and milestone data included in a Life jr backup file). Cloud copies are stored in the same Supabase database and limited to the ten newest copies per account, with schema version, upload time, size and a device label such as the iPhone name.</li>
+</ul>
+<p>If you are signed out, local data stays on your iPhone and is not uploaded. We do not store your Notion token, photos or contacts in Life jr Cloud. Account data, synced rows and cloud copies are protected in transit with TLS, isolated per account with PostgreSQL Row Level Security, and encrypted at rest by our hosting provider.</p>
+<h2>3. Optional Notion connection</h2>
+<p>Notion is an optional, independent integration. If you paste a Notion integration token, it is stored in the iOS Keychain on your device and used only to pull rows from Notion that you ask to pull (or allow auto-pull while the app is open). Life jr does not write to Notion and does not send your Notion token to Life jr Cloud. Removing the token or deleting the app removes it from this device.</p>
+<h2>4. Service providers</h2>
+<p>We use the following processors only to provide the optional features you choose:</p>
+<ul>
+<li><strong>Supabase</strong> — authentication, PostgreSQL database and Edge Function for account deletion (EU region).</li>
+<li><strong>Google</strong> — optional Google sign-in authentication.</li>
+<li><strong>Apple</strong> — optional Sign in with Apple authentication.</li>
+<li><strong>Notion</strong> — optional read-only import using your own integration token.</li>
+</ul>
+<p>We do not sell personal data, show ads, use tracking SDKs, or share data for advertising. Life jr does not currently include analytics or crash-reporting SDKs.</p>
+<h2>5. Your choices and deletion</h2>
+<ul>
+<li><strong>Keep everything local:</strong> do not sign in and do not add a Notion token.</li>
+<li><strong>Back up or export:</strong> export a readable JSON copy or a passphrase-encrypted copy from Settings → Data &amp; Privacy.</li>
+<li><strong>Sign out:</strong> removes the Life jr Cloud session from this device; synced rows and cloud copies remain on the server until you delete your account.</li>
+<li><strong>Delete account:</strong> in Settings → Account &amp; Cloud choose <strong>Delete account</strong>. This deletes your Life jr Cloud account, session, synced rows and cloud copies from Supabase. Data stored locally on this iPhone is not erased unless you delete the app or erase it separately.</li>
+<li><strong>Notion:</strong> remove the token in Settings to disconnect Notion from this device.</li>
+</ul>
+<p>To request access or deletion by email/issue tracker if you cannot use the in-app controls, contact us at the link above.</p>
+<h2>6. Security and retention</h2>
+<p>Synced records are kept while your account exists, are overwritten when a newer revision arrives, and keep a deletion marker when removed so other devices can apply the deletion. Cloud copies are kept until you delete your account or they fall outside the ten newest copies for your account. Account data is retained while your account exists. No method of transmission or storage is completely secure; keep your device passcode and sign-in credentials private.</p>
+<h2>7. Children</h2>
+<p>Life jr is not directed to children under 13, and we do not knowingly collect personal information from children.</p>
+<h2>8. Changes</h2>
+<p>We may update this policy as features change. The effective date above will change, and material changes will be disclosed in the app or release notes before they take effect.</p>
+<h2>9. Contact</h2>
+<p>Questions or requests: <a href="https://github.com/alhosseinjr/life-jr-legal/issues">https://github.com/alhosseinjr/life-jr-legal/issues</a></p>
+    </article>
+    </div>
+  </main>
+  <footer>
+    <div class="wrap">
+      <span>© 2026 Life jr</span>
+      <span><a href="https://alhosseinjr.github.io/life-jr-legal/privacy/">Privacy</a> · <a href="https://alhosseinjr.github.io/life-jr-legal/terms/">Terms</a> · <a href="https://alhosseinjr.github.io/life-jr-legal/support/">Support</a></span>
+    </div>
+  </footer>
+</body>
+</html>
