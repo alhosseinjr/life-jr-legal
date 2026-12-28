@@ -34,7 +34,7 @@
 <h2>1. Local-first by default</h2>
 <p>Life jr is designed to keep your planning and habit data on your iPhone. Without signing in to Life jr Cloud and without connecting Notion, the app does not send your notes, tasks, goals, projects, habits, metrics, reviews or profile photo/name to a server. You can use every core feature without an account.</p>
 <h2>2. Optional Life jr Cloud account</h2>
-<p>If you choose to create an account, you may sign in with Google, Sign in with Apple, or an email sign-in code. We receive and store:</p>
+<p>If you choose to create an account, you may sign in with Google or an email sign-in code. We receive and store:</p>
 <ul>
 <li>Your account identifier (Supabase Auth user ID), email address, and name if your sign-in provider shares it.</li>
 <li>Synced records you choose to sync: tasks, projects, areas, goals and milestones, habits and habit logs, metrics and metric readings, notes, and saved reviews (including the counts shown on a review). These are stored as individual rows in separate per-account tables in our Supabase database (hosted in the European Union, <code>eu-central-1</code>), together with a server revision number, update time and a deletion marker when a row is removed. Sync runs when the app opens while you are signed in and when you tap <strong>Sync now</strong>. If two devices change the same row, the newer cloud revision wins.</li>
@@ -48,7 +48,6 @@
 <ul>
 <li><strong>Supabase</strong> — authentication, PostgreSQL database and Edge Function for account deletion (EU region).</li>
 <li><strong>Google</strong> — optional Google sign-in authentication.</li>
-<li><strong>Apple</strong> — optional Sign in with Apple authentication.</li>
 <li><strong>Notion</strong> — optional read-only import using your own integration token.</li>
 </ul>
 <p>We do not sell personal data, show ads, use tracking SDKs, or share data for advertising. Life jr does not currently include analytics or crash-reporting SDKs.</p>
