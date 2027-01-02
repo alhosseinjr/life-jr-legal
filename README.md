@@ -8,4 +8,4 @@ Public pages for the Life jr iPhone app:
 
 The canonical legal text and the iOS app live in the private `alhosseinjr/LIFE-JR` repository. These static HTML pages are published with GitHub Pages from `main` so users and App Store Connect can read them without access to the source repository.
 
-Support requests are handled through this repository's public issues. Do not post passwords, account tokens, Notion tokens, private notes or other sensitive personal data.
+Support requests are handled through this repository's public issues. Do not post passwords, account tokens, private notes or other sensitive personal data.
